@@ -1,0 +1,44 @@
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <!-- Update Market Prices Header -->
+    <TextView
+        android:id="@+id/updateMarketPricesText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Update Market Prices"
+        android:textSize="18sp"
+        android:layout_marginTop="16dp" />
+
+    <!-- Product Selection Spinner -->
+    <Spinner
+        android:id="@+id/productSpinner"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_marginTop="16dp"
+        android:padding="12dp" />
+
+    <!-- Price Input -->
+    <EditText
+        android:id="@+id/priceInput"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:hint="Enter Price(per KG)"
+        android:inputType="numberDecimal"
+        android:padding="12dp"
+        android:layout_marginTop="16dp" />
+
+    <!-- Update Price Button -->
+    <Button
+        android:id="@+id/updatePriceButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Update Price"
+        android:minHeight="48dp"
+        android:padding="12dp"
+        android:layout_marginTop="32dp" />
+</LinearLayout>

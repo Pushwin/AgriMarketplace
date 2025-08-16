@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <!-- Product Name -->
+    <TextView
+        android:id="@+id/productName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Product Name"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+    <!-- Price -->
+    <TextView
+        android:id="@+id/price"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Price: ₹0"
+        android:textSize="16sp" />
+
+    <!-- Buyer Name -->
+    <TextView
+        android:id="@+id/buyerName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Buyer: Unknown"
+        android:textSize="16sp" />
+
+    <!-- Shop Name -->
+    <TextView
+        android:id="@+id/shopName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Shop: Unknown Shop"
+        android:textSize="16sp" />
+
+    <!-- Address -->
+    <TextView
+        android:id="@+id/address"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Address: Unknown Address"
+        android:textSize="16sp" />
+
+    <!-- RatingBar for Ratings -->
+    <RatingBar
+        android:id="@+id/buyerRatingBar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:numStars="5"
+        android:stepSize="0.5"
+        android:isIndicator="true"
+        android:rating="4.0"
+        android:layout_marginTop="8dp" />
+
+    <!-- Request Button -->
+    <Button
+        android:id="@+id/requestButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Send Request"
+        android:layout_marginTop="8dp" />
+
+    <!-- Reviews Button -->
+    <Button
+        android:id="@+id/reviewsButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="See Reviews"
+        android:layout_marginTop="8dp"
+        android:layout_gravity="center" />
+</LinearLayout>

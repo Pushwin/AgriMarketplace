@@ -1,0 +1,51 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <!-- Product Spinner -->
+    <Spinner
+        android:id="@+id/productSpinner"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_marginTop="16dp"
+        android:minHeight="48dp"
+        android:padding="8dp" />
+
+
+    <!-- Product Description Input -->
+    <EditText
+        android:id="@+id/productDescriptionInput"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Enter Contact No.,Adress and Description"
+        android:inputType="text"
+        android:minHeight="48dp"
+        android:padding="8dp"
+        android:layout_marginTop="16dp" />
+
+
+
+    <!-- Product Quantity Input -->
+    <EditText
+        android:id="@+id/productQuantityInput"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Enter Product Quantity( Kg )"
+        android:inputType="number"
+        android:minHeight="48dp"
+        android:padding="8dp"
+        android:layout_marginTop="16dp" />
+
+    <!-- Add Product Button -->
+    <Button
+        android:id="@+id/addProductButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Add Product"
+        android:layout_marginTop="32dp"
+        android:layout_gravity="center" />
+</LinearLayout>
+
+

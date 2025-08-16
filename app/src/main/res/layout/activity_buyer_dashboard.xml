@@ -1,0 +1,52 @@
+<androidx.core.widget.NestedScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Welcome Text -->
+        <TextView
+            android:id="@+id/welcomeBuyerText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Welcome, Buyer!"
+            android:textSize="20sp"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Button to Update Market Prices -->
+        <Button
+            android:id="@+id/updateMarketPriceButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Update Market Prices" />
+
+        <!-- Button to View Seller Requests -->
+        <Button
+            android:id="@+id/viewRequestsButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="View Seller Requests" />
+
+        <!-- RecyclerView to Display Requests -->
+        <!-- Remove or comment out this section -->
+        <!-- <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/requestsRecyclerView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp" /> -->
+
+
+        <!-- Button to Update Profile -->
+        <Button
+            android:id="@+id/updateProfileButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Update Profile"
+            android:layout_marginTop="16dp" />
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

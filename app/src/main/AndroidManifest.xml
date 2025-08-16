@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.agrimarketplace">
+
+    <!-- Internet permission for Firebase and other network-based functionalities -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.AgriMarketplace">
+
+        <!-- Main Activity -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Login Activity -->
+        <activity
+            android:name=".LoginActivity"
+            android:exported="true" />
+
+        <!-- Sign Up Activity -->
+        <activity
+            android:name=".SignUpActivity"
+            android:exported="true" />
+
+        <!-- Home Activity -->
+        <activity
+            android:name=".HomeActivity"
+            android:exported="true" />
+
+        <!-- Cart Activity -->
+        <activity
+            android:name=".CartActivity"
+            android:exported="true" />
+
+        <!-- Product List Activity -->
+        <activity
+            android:name=".ProductListActivity"
+            android:exported="true" />
+
+        <!-- Add Product Activity -->
+        <activity
+            android:name=".AddProductActivity"
+            android:exported="true" />
+
+        <!-- Product Details Activity -->
+        <activity
+            android:name=".ProductDetailsActivity"
+            android:exported="true" />
+
+        <!-- Buyer Dashboard Activity -->
+        <activity
+            android:name=".BuyerDashboardActivity"
+            android:exported="true" />
+
+        <!-- Buyer Requests Activity -->
+        <activity
+            android:name=".BuyerRequestsActivity"
+            android:exported="true" />
+
+        <!-- Market Prices Activity -->
+        <activity
+            android:name=".MarketPricesActivity"
+            android:exported="true" />
+
+        <!-- Seller Dashboard Activity -->
+        <activity
+            android:name=".SellerDashboardActivity"
+            android:exported="true" />
+
+        <!-- Update Market Prices Activity -->
+        <activity
+            android:name=".UpdateMarketPricesActivity"
+            android:exported="true" />
+
+        <activity android:name=".ViewSellerRequestsActivity"
+            android:exported="true" />
+
+        <activity android:name=".RatingsReviewsActivity"
+            android:exported="true" />
+
+        <activity
+            android:name=".BuyerProfileActivity"
+            android:exported="true" />
+
+        <activity android:name=".SubmitRatingActivity">
+
+        </activity>
+
+        <!-- Firebase Messaging Service -->
+        <service
+            android:name=".MyFirebaseMessagingService"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="com.google.firebase.MESSAGING_EVENT" />
+            </intent-filter>
+        </service>
+
+    </application>
+
+</manifest>

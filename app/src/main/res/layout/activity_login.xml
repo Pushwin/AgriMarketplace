@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <!-- Welcome Text -->
+    <TextView
+        android:id="@+id/welcomeText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Welcome to AgriMarketplace"
+        android:textSize="32sp"
+        android:textStyle="bold"
+        android:textColor="#3F51B5"
+        android:gravity="center"
+        android:layout_marginTop="32dp"
+        android:layout_alignParentTop="true"
+        android:fontFamily="sans-serif-condensed" />
+
+    <!-- Email Field -->
+    <EditText
+        android:id="@+id/emailEditText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Enter email"
+        android:inputType="textEmailAddress"
+        android:minHeight="48dp"
+        android:padding="8dp"
+        android:layout_below="@id/welcomeText"
+        android:layout_marginTop="32dp"
+        android:layout_marginBottom="16dp"
+        android:textSize="16sp"
+        android:textColor="#000000"
+        android:backgroundTint="#3F51B5" />
+
+    <!-- Password Field -->
+    <EditText
+        android:id="@+id/passwordEditText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Enter password"
+        android:inputType="textPassword"
+        android:minHeight="48dp"
+        android:padding="8dp"
+        android:layout_below="@id/emailEditText"
+        android:layout_marginBottom="16dp"
+        android:textSize="16sp"
+        android:textColor="#000000"
+        android:backgroundTint="#3F51B5" />
+
+    <!-- Login Button -->
+    <Button
+        android:id="@+id/loginButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Login"
+        android:minHeight="48dp"
+        android:padding="8dp"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#3F51B5"
+        android:layout_below="@id/passwordEditText"
+        android:textSize="18sp" />
+
+    <!-- Go to Sign-Up Button -->
+    <Button
+        android:id="@+id/goToSignUpButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Don't have an account? Sign Up"
+        android:layout_below="@id/loginButton"
+        android:layout_marginTop="16dp"
+        android:padding="8dp"
+        android:textColor="#3F51B5"
+        android:textSize="14sp"
+        android:backgroundTint="#E8EAF6" />
+
+    <!-- Spacer to push motivational text to bottom -->
+    <View
+        android:id="@+id/space"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_below="@id/goToSignUpButton"
+        android:layout_marginTop="32dp" />
+
+    <!-- Motivational Quote -->
+    <TextView
+        android:id="@+id/motivationalQuote"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Welcome to the Marketplace! Discover the best deals and make your shopping experience unforgettable."
+        android:textSize="18sp"
+        android:textColor="#000000"
+        android:gravity="center"
+        android:layout_below="@id/space"
+        android:layout_marginTop="32dp"
+        android:layout_alignParentBottom="true"
+        android:layout_marginBottom="32dp"
+        android:fontFamily="sans-serif-condensed" />
+
+</RelativeLayout>

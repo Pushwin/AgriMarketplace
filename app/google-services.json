@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1023353652700",
+    "project_id": "agri-app-8aa15",
+    "storage_bucket": "agri-app-8aa15.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1023353652700:android:35d7e3e4455ea3358efb19",
+        "android_client_info": {
+          "package_name": "com.example.agrimarketplace"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyANpiv7T6wH8bDx6_hBs3O5MWht1rupb9g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

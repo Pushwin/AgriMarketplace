@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <!-- Title of the Marketplace -->
+    <TextView
+        android:id="@+id/marketplaceTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Welcome to the Agri Marketplace"
+        android:textSize="24sp"
+        android:layout_marginBottom="20dp"
+        android:layout_centerHorizontal="true"/>
+
+    <!-- Marketplace description -->
+    <TextView
+        android:id="@+id/marketplaceDescription"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Explore regional agricultural products and connect with buyers and sellers."
+        android:textSize="16sp"
+        android:layout_below="@id/marketplaceTitle"
+        android:layout_marginBottom="30dp"
+        android:padding="10dp"/>
+
+    <!-- Button for the buyer to view products -->
+    <Button
+        android:id="@+id/buyerButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="I am a Buyer"
+        android:layout_below="@id/marketplaceDescription"
+        android:layout_centerHorizontal="true"
+        android:padding="8dp"/>
+
+    <!-- Button for the seller to add their product -->
+    <Button
+        android:id="@+id/sellerButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="I am a Seller"
+        android:layout_below="@id/buyerButton"
+        android:layout_centerHorizontal="true"
+        android:padding="8dp"
+        android:layout_marginTop="20dp"/>
+</RelativeLayout>

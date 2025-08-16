@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">AgriMarketplace</string>
+    <string name="username_label">Username</string>
+    <string name="email_label">Email</string>
+    <string name="password_label">Password</string>
+    <string name="sign_up_button">Sign Up</string>
+    <string name="welcome_text">Welcome, Buyer!</string>
+    <string name="update_market_price">Update Market Prices</string>
+    <string name="view_requests">View Seller Requests</string>
+    <string name="update_profile">Update Profile</string>
+    <string name="clear_search_button_text">Clear Search</string>
+    <string name="market_prices_text">Market Prices</string>
+    <string name="search_button_text">Search</string>
+    <string name="search_hint_text">Search for a product</string>
+
+</resources>
